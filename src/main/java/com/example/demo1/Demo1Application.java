@@ -21,6 +21,9 @@ public class Demo1Application {
     public String getStatus() {
         return "Application is running";
     }
+    public String getStatus1() {
+        return "Application is running1";
+    }
 
 
 
